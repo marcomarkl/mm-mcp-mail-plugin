@@ -7,6 +7,7 @@ The user works in their mail app, so drafts belong in the mailbox, not only in t
 - forward: `forward` with `draft: true`,
 - new mail: `create_draft`,
 - change an existing draft: `update_draft`, then use the returned id.
+- attach a file the user names: `request_upload` first, then `attachments` (new mail, reply, forward) or `addAttachments` (existing draft) with the `uploadId`; never as base64 (see SKILL.md, Attaching files).
 
 Several replies: one draft per mail, each saved on its own, then one short report listing recipient and subject per draft. Never send a batch. Only when the user explicitly asks for text in the chat (to copy it elsewhere) skip the drafts.
 
